@@ -30,7 +30,7 @@ A simple blog application built with Laravel and Tailwind CSS.
 
 ### 1. Clone the repository
 
--   git clone https://github.com/YOUR_USERNAME/laravel-blog.git
+-   git clone https://github.com/Abdelrah-man10/laravel_blog_app.git
 -   cd laravel-blog
 -   composer install
 -   php artisan serve
